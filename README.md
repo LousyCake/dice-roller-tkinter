@@ -1,56 +1,67 @@
 # Dice Roller
 
-![Dice Roller GUI](img/1.png)
-
-## Introduction
-
-This Python script implements a simple Dice Roller application using the tkinter library. The application provides a graphical interface for rolling two dice and displaying the result.
+A minimal desktop dice roller built with Python and Tkinter. The application simulates rolling two six-sided dice and displays both results in the interface.
 
 ## Features
 
-- Roll two dice simultaneously.
-- View the result of each dice roll.
-- Clear the result display.
+- Roll two six-sided dice in one action.
+- Display each die's result separately.
+- Clear the displayed result.
+- Simple desktop interface with no third-party Python dependencies.
 
-## Installation
+## Technology
 
-To run the Dice Roller application, ensure you have Python installed on your system. Then, follow these steps:
-
-1. Clone the repository:
-
-   ```
-   git clone https://github.com/LousyCake/dice-roller-tkinter.git
-   ```
-
-2. Run the script:
-
-    ```
-    python DiceRoller.py
-    ```
-
-## Usage
-
-1. Click the "Roll Dice" button to roll two dice.
-2. The result of each dice roll will be displayed on the screen.
-3. To clear the result, click the "Clear Result" button.
+- **Language:** Python 3
+- **GUI:** Tkinter
+- **Randomization:** Python `random` module
 
 ## Screenshots
 
-![Dice Roller Screenshot](img/2.png)
-![Dice Roller Screenshot](img/3.png)
+![Dice roller interface](img/1.png)
 
-## Dependencies
+![Dice roll result](img/2.png)
 
-- Python 3.x
-- tkinter
+![Application view](img/3.png)
 
-## Code Explanation
+## Prerequisites
 
-- The __'DiceRollerApp'__ class initializes the tkinter window and sets up the GUI components.
-- Two buttons, "Roll Dice" and "Clear Result", are created to roll the dice and clear the result, respectively.
-- The __'roll_dice'__ method generates random values for two dice and updates the result label with the values.
-- The __'clear_result'__ method clears the result label.
-- The __'main'__ function creates an instance of __'DiceRollerApp'__ and starts the tkinter event loop.
+- Python 3 installed.
+- Tkinter available in the Python installation.
+
+On some Linux distributions, Tkinter may need to be installed separately through the package manager.
+
+## Run locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/LousyCake/dice-roller-tkinter.git
+   cd dice-roller-tkinter
+   ```
+
+2. Run the application:
+
+   ```bash
+   python DiceRoller.py
+   ```
+
+   If your system uses `python3`:
+
+   ```bash
+   python3 DiceRoller.py
+   ```
+
+## Usage
+
+1. Select **Roll Dice** to generate two values.
+2. The application displays the result for Dice 1 and Dice 2.
+3. Select **Clear Result** to remove the displayed values.
+4. Roll again to generate a new pair.
+
+## Implementation notes
+
+The application is implemented in `DiceRoller.py`. The `DiceRollerApp` class creates the Tkinter interface and handles the roll and clear actions. Each die is selected independently from the values 1 through 6.
 
 ## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+See [LICENSE](./LICENSE) for details.
